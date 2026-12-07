@@ -24,7 +24,12 @@
     "cypress": "^16.1.0",
     "jsdom": "^26.1.0",
     "rollup": "^4.63.4",
-    "vite": "^5.4.8",
-    "vitest": "^4.1.11"
+    "vite": "^8.4.1",
+    "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "editorconfig": "4.0.3",
+    "glob": "14.0.6",
+    "minimatch": "11.0.10"
   }
 }
